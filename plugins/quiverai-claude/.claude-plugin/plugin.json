@@ -2,7 +2,7 @@
   "name": "quiverai",
   "displayName": "QuiverAI",
   "version": "0.2.0",
-  "description": "Generate, refine, vectorize, and animate SVG assets with Arrow 2 through the hosted QuiverAI MCP server.",
+  "description": "Generate, refine, vectorize, and animate SVG assets through the hosted QuiverAI MCP server.",
   "author": {
     "name": "QuiverAI",
     "email": "support@quiver.ai"
